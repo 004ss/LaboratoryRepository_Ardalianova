@@ -6,7 +6,7 @@
 #include <sstream>
 #include <string>
 using namespace std;
-//Testing
+//Testing for a video
 double a, b, h;
 int n;
 bool dataReady = false;
