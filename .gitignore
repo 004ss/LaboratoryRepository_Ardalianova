@@ -1,1 +1,6 @@
 .vs/
+x64/
+Debug/
+Release/
+*.user
+/LabWork2_ArdalianovaSofiia/LabWork2_ArdalianovaSofiia/results.txt
