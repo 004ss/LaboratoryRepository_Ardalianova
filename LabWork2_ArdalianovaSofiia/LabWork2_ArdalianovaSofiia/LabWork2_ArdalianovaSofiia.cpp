@@ -8,15 +8,9 @@
 #include <stdexcept>
 using namespace std;
 
-// Global variables: input data of the program
 double a, b, h;
 int n;
 bool dataReady = false;
-
-// ---------------------------------------------------------------
-// Functions that check the data. If the data is wrong, they throw
-// an exception (invalid_argument) with the text of the error.
-// ---------------------------------------------------------------
 
 // Converts a line to a number. Throws if the line is not a number (for example "1f").
 double checkValidInput(string s)
@@ -77,14 +71,10 @@ int checkMenuOption(string s)
     return option;
 }
 
-// ---------------------------------------------------------------
-// Calculation
-// ---------------------------------------------------------------
 
-// Calculates y for one value of x.
 double calculate(double x, int n)
 {
-    checkValidN(n);                 // the formula has sense only for n > 2
+    checkValidN(n);                 
 
     double y = 0;
     if (x < 0)
@@ -110,17 +100,12 @@ double calculate(double x, int n)
     return y;
 }
 
-// Returns how many points x = a, a+h, ... <= b there are in the range.
 int countPoints(double a, double b, double h)
 {
     checkValidRange(a, b);
     checkValidStep(h);
     return (int)floor((b - a) / h + 0.000001) + 1;   // small value against rounding errors
 }
-
-// ---------------------------------------------------------------
-// Screens
-// ---------------------------------------------------------------
 
 void clearScreen()
 {
@@ -143,7 +128,6 @@ void showError(const invalid_argument& e)
     cout << "  [!] Error: " << e.what() << ". Enter again.\n";
 }
 
-// Asks for a number until the user enters a correct one.
 double inputNumber(string text)
 {
     while (true)

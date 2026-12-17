@@ -4,4 +4,5 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="LabWork2_ArdalianovaSofiia/LabWork2_ArdalianovaSofiia.vcxproj" Id="8b1a84a8-7f70-4011-a179-b7b3595d2ef6" />
+  <Project Path="UnitTests/UnitTests.vcxproj" />
 </Solution>
